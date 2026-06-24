@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+scikit-learn
+numpy
+pandas
+geoalchemy2
+shapely
+python-multipart
